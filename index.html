@@ -16,8 +16,8 @@
 <meta name="twitter:image" content="https://holdenkrivelin.com/holden-portrait.jpg">
 <style>
   :root{
-    --bg:#16171A; --surface:#1E1F23; --text:#F1E9D7; --muted:#C9BBA0;
-    --champagne:#D8BE8C; --border:#3A382F;
+    --bg:#0C0F2B; --surface:#171C42; --text:#F2F1FA; --muted:#B9BCE0;
+    --accent:#7C3AED; --accent-soft:#C4B5FD; --coral:#FF5A3C; --border:#232862;
   }
   *{box-sizing:border-box; margin:0; padding:0;}
   body{background:var(--bg); color:var(--text); font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.65; -webkit-font-smoothing:antialiased;}
@@ -27,20 +27,20 @@
   h1{font-family:Georgia,"Times New Roman",serif; font-weight:600; letter-spacing:.14em; font-size:2rem; color:var(--text); margin-top:18px;}
   .tagline{color:var(--muted); font-size:1.02rem; margin-top:10px;}
   section{margin-top:56px;}
-  h2{font-family:Georgia,"Times New Roman",serif; font-size:1.35rem; letter-spacing:.18em; color:var(--champagne); border-bottom:1px solid var(--border); padding-bottom:10px; margin-bottom:24px;}
+  h2{font-family:Georgia,"Times New Roman",serif; font-size:1.35rem; letter-spacing:.18em; color:var(--accent-soft); border-bottom:1px solid var(--border); padding-bottom:10px; margin-bottom:24px;}
   p{margin-bottom:16px; font-size:1.05rem;}
-  .signoff{font-family:Georgia,"Times New Roman",serif; letter-spacing:.12em; color:var(--champagne); margin-top:20px;}
-  .portrait{display:block; width:140px; height:140px; border-radius:50%; object-fit:cover; border:3px solid var(--champagne); margin:6px auto 26px;}
-  .exhibit{background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--champagne); padding:20px 22px; margin-bottom:18px;}
-  .exhibit .kicker{font-size:.78rem; letter-spacing:.22em; color:var(--champagne); text-transform:uppercase;}
+  .signoff{font-family:Georgia,"Times New Roman",serif; letter-spacing:.12em; color:var(--accent-soft); margin-top:20px;}
+  .portrait{display:block; width:140px; height:140px; border-radius:50%; object-fit:cover; border:3px solid var(--accent); margin:6px auto 26px;}
+  .exhibit{background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--accent); padding:20px 22px; margin-bottom:18px;}
+  .exhibit .kicker{font-size:.78rem; letter-spacing:.22em; color:var(--accent-soft); text-transform:uppercase;}
   .exhibit h3{font-family:Georgia,"Times New Roman",serif; font-size:1.25rem; margin:6px 0 8px;}
   .exhibit p{margin:0; color:var(--text);}
-  .quote{background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--champagne); padding:22px 24px; margin-bottom:18px;}
+  .quote{background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--accent); padding:22px 24px; margin-bottom:18px;}
   .quote p{font-family:Georgia,"Times New Roman",serif; font-size:1.3rem; line-height:1.5; margin:0;}
-  .resume-btn{display:inline-block; margin-top:14px; padding:13px 26px; border:1.5px solid var(--champagne); color:var(--champagne); text-decoration:none; font-size:1rem; letter-spacing:.04em; border-radius:4px;}
-  .resume-btn:hover{background:var(--champagne); color:#16171A;}
+  .resume-btn{display:inline-block; margin-top:14px; padding:13px 26px; border:1.5px solid var(--coral); background:var(--coral); color:#0C0F2B; font-weight:600; text-decoration:none; font-size:1rem; letter-spacing:.04em; border-radius:4px;}
+  .resume-btn:hover{background:var(--accent-soft); border-color:var(--accent-soft); color:#0C0F2B;}
   .proof{display:flex; flex-wrap:wrap; gap:14px; margin-top:44px;}
-  .proof .stat{flex:1 1 200px; background:var(--surface); border:1px solid var(--border); border-top:3px solid var(--champagne); padding:20px 22px; text-align:center;}
+  .proof .stat{flex:1 1 200px; background:var(--surface); border:1px solid var(--border); border-top:3px solid var(--accent); padding:20px 22px; text-align:center;}
   .proof .big{font-family:Georgia,"Times New Roman",serif; font-size:1.55rem; color:var(--text); letter-spacing:.02em;}
   .proof .small{color:var(--muted); font-size:.92rem; margin-top:6px; line-height:1.45;}
   .reach-btns{display:flex; flex-wrap:wrap; gap:14px;}
@@ -50,14 +50,20 @@
   .closing .signoff{font-size:1.05rem;}
   footer{margin-top:72px; border-top:1px solid var(--border); padding-top:26px; text-align:center; color:var(--muted); font-size:.95rem;}
   footer .social{margin-bottom:12px;}
-  footer .social a{color:var(--champagne); text-decoration:none; margin:0 10px;}
+  footer .social a{color:var(--accent-soft); text-decoration:none; margin:0 10px;}
+  .skip-link{position:absolute; left:-9999px; top:0; background:var(--coral); color:#0C0F2B; font-weight:600; padding:10px 18px; z-index:100; text-decoration:none;}
+  .skip-link:focus{left:0;}
+  :focus-visible{outline:3px solid #C4B5FD; outline-offset:2px;}
+  @media (prefers-reduced-motion: reduce){ *{animation:none !important; transition:none !important; scroll-behavior:auto !important;} }
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 <div class="wrap">
 
+ <main id="main">
   <header>
-    <img class="symbol" src="viresa-vsprout.jpg" alt="Viresa Labs — the V Sprout, the company symbol">
+    <img class="symbol" src="v-sprout-blue.jpg" alt="Viresa Labs — the V Sprout, the company symbol">
     <h1>HOLDEN KRIVELIN</h1>
     <p class="tagline">Ten years in food service and hospitality.</p>
   </header>
@@ -122,6 +128,7 @@
     <p class="line">The future doesn't wait. Neither do we.</p>
     <p class="signoff">— HOLDEN</p>
   </section>
+ </main>
 
   <footer>
     <div class="social" id="social-links"><a href="https://www.instagram.com/holdenkrivelin">Instagram — @holdenkrivelin</a> · <a href="https://www.facebook.com/profile.php?id=1102964419573154">Facebook — HOLDEN</a></div>
